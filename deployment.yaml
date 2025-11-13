@@ -1,5 +1,5 @@
 
-apiVersion: apps/vi 
+apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: complete-prodcution-e2e-deployment
