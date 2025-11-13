@@ -10,14 +10,14 @@ spec:
       app: complete-prodcution-e2e-app
   template:
     metadata:
-      Labels:
+      labels:
         app: complete-prodcution-e2e-app
     spec:
       containers:
         - name: complete-prodcution-e2e-ppp
           image: toussema/complete-prodcution-e2e-pipeline:1.0.0-6
           resources:
-            Limits:
+            limits:
               memory: "256Mi"
               cpu: "500m"
           ports:
